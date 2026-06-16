@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rat in a Maze</title>
+    <link rel="stylesheet" href="styles/ratmaze.css">
+</head>
+<body>
+    <div class="navbar"><h1>Rat in a Maze</h1>
+      <button id="home-pg">⌂</button></div>
+    <div class="controls">
+        <input type="number" id="size" min="2" placeholder="Grid Size">
+        <button onclick="generateGrid()">Generate Grid</button>
+        <button onclick="solveMaze()">Solve</button>
+        <button onclick="location.reload()">Reset</button>
+    </div>
+
+    <div id="board"></div>
+<script src="js/ratmaze.js"></script>
+</body>
+</html>

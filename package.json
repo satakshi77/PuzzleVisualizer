@@ -1,0 +1,12 @@
+{
+  "name": "puzzle_solver",
+  "version": "1.0.0",
+  "description": "Puzzle Solver Engine",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+   
+  }
+}
